@@ -1,79 +1,30 @@
-## &nbsp; <img src="https://c.tenor.com/oqyUP8ollp8AAAAi/amphibia-anne-boonchuy.gif" alt="Waving hand" width="50px">[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Ubuntu&color=%2336BCF7&vCenter=true&height=35&lines=root%40gokula-krishnan-k~%23+whoami;%E2%9C%93+Devops+Engineer;%E2%9C%93+Cloud+Engineer+;%E2%9C%93+Security+Engineer+;%E2%9C%93+Blogger+;%E2%9C%93+Youtuber+;%E2%9C%93+Automation+Developer+;%E2%9C%93+Open+source+Toolmaker+)](https://git.io/typing-svg)
+# Gokula Krishnan K
 
+**Senior Platform / DevOps Engineer — Chennai, India**
 
+I build and operate cloud platforms on AWS and Kubernetes, with a focus on reliability, cost, security, and developer experience. 4.5+ years across DevOps and cloud platform engineering.
 
-###
+**Core stack:** AWS EKS · Kubernetes · Terraform · GitOps (Argo CD) · Istio · Helm · Docker · Linux · Python / Bash
 
-<h3 align="center">I Am passionate On Technology</h3>
+## Selected impact
 
-<p
- align="left"> <img
-src="https://komarev.com/ghpvc/?username=krishnansai&label=Profile%20views&color=0e75b6&style=flat"
- alt="krishnansai" /> </p>
+- Cut cloud costs by **75%** through platform optimisation
+- Led a **zero-downtime Istio migration across 64 services**
+- Reduced environment provisioning from **one week to one hour** through automation
 
-- 🔭 I’m currently working on **Product base company** 
+## Featured projects
 
-- 🔭 addicted on Linux **$**
+- **[ai-runtime-firewall](https://github.com/krishnansai/ai-runtime-firewall)** — Application-level gateway prototype for AI agent actions: policy enforcement, exact-request approvals, and append-only audit events. FastAPI + React/TypeScript.
+- **[devops-cli-hub](https://github.com/krishnansai/devops-cli-hub)** — Cross-platform DevOps workstation bootstrap tool with a catalog of 146 CLIs for Kubernetes, cloud, cost, security, and GitOps — one command to list, check, dry-run, and install.
+- **[Devops](https://github.com/krishnansai/Devops)** — Practical notes and commands for Linux, Bash, Docker, Kubernetes, and Helm.
 
-- 🌱 I’m currently learning **Devops , Hacking, Cloud.**
+## Currently exploring
 
+AI runtime security — how to give AI agents useful access to production systems without giving them unchecked power: policy, approvals, and auditability by default.
 
-- 👯 I’m looking to collaborate on **open Source projects**
+## Connect
 
-- 📫 My Portfolio [https://krishnansai.github.io/Linux_portfolio/](https://krishnansai.github.io/Linux_portfolio/)
+- Portfolio: https://krishnansai.github.io/Linux_portfolio/
+- LinkedIn: https://www.linkedin.com/in/gokula-krishnan-kumaran/
 
-- 📝 I regularly write articles on [https://twinsaitechie.blogspot.com/](https://twinsaitechie.blogspot.com/)
-
-
-- 📫 How to reach me **krishnansai71@gmail.com**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a
- href="https://twitter.com/krishnansai71" target="blank"><img 
-align="center" 
-src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
- alt="krishnansai71" height="30" width="40" /></a>
-<a 
-href="https://www.linkedin.com/in/gokula-krishnan-kumaran/" 
-target="blank"><img align="center" 
-src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
- alt="gokula-krishnan-k-4328a3202" height="30" width="40" 
-/></a>
-<a href="https://codesandbox.com/krishnansai" 
-target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg"
- alt="krishnansai" height="30" width="40" /></a>
-<a 
-href="https://instagram.com/_krishnan_sai_" target="blank"><img 
-align="center" 
-src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
- alt="_krishnan_sai_" height="30" width="40" /></a>
-<a 
-href="https://www.youtube.com/channel/UC_oEMYOCgK5-dZ1A2AIH6KQ" 
-target="blank"><img align="center" 
-src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
- alt="uc_oemyocgk5-dz1a2aih6kq" height="30" width="40" /></a>
-<a
- href="https://www.hackerrank.com/krishnansai71" 
-target="blank"><img align="center" 
-src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
- alt="krishnansai71" height="30" width="40" /></a>
-</p>
-
-
-
-
-<p><img align="left" 
-src="https://github-readme-stats.vercel.app/api/top-langs?username=krishnansai&show_icons=true&locale=en&layout=compact"
- alt="krishnansai" /></p>
-
-<br />
-
-<p>&nbsp;<img 
-align="center" 
-src="https://github-readme-stats.vercel.app/api?username=krishnansai&show_icons=true&locale=en"
- alt="krishnansai" /></p>
-
-
-
+Open to Platform Engineering / DevSecOps roles — remote, and open to international relocation.
